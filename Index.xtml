@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Thanushan Tharmalingam</title>
+    <style>
+        :root {
+            --primary-bg: #212529;
+            --accent-blue: #3498db;
+            --text-main: #333;
+            --sidebar-text: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 20px;
+            color: var(--text-main);
+        }
+
+        .cv-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            display: flex;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            min-height: 1100px;
+        }
+
+        /* Sidebar Section */
+        .sidebar {
+            width: 30%;
+            background-color: var(--primary-bg);
+            color: var(--sidebar-text);
+            padding: 30px 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-blue);
+            margin: 0 auto 20px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .sidebar h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--accent-blue);
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        .sidebar p, .sidebar li {
+            font-size: 0.85rem;
+            line-height: 1.6;
+            list-style: none;
+            padding: 0;
+            margin: 8px 0;
+        }
+
+        /* Main Content Section */
+        .main-content {
+            width: 70%;
+            padding: 40px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: var(--primary-bg);
+            letter-spacing: 2px;
+        }
+
+        .section-header {
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            border-bottom: 1px solid #ddd;
+            margin-top: 30px;
+            padding-bottom: 5px;
+        }
+
+        .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .date-range {
+            font-weight: bold;
+            color: #777;
+            font-size: 0.85rem;
+        }
+
+        .job-title {
+            font-weight: bold;
+            display: block;
+            font-size: 1.05rem;
+            margin-top: 2px;
+        }
+
+        .company-name {
+            color: var(--accent-blue);
+            font-style: italic;
+        }
+
+        .ref-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .cv-wrapper { flex-direction: column; }
+            .sidebar, .main-content { width: 100%; box-sizing: border-box; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-wrapper">
+    <aside class="sidebar">
+        <img src="profile.jpg" alt="Thanushan Tharmalingam" class="profile-img">
+        
+        <h2>Contact</h2>
+        <p>📞 +94752664187</p>
+        <p>📧 thanujantharun@gmail.com</p>
+        <p>📍 Pillaiyar Kovil Road,<br>Korakallimadu</p>
+
+        <h2>Skills</h2>
+        <ul>
+            <li>• Leadership</li>
+            <li>• Teamwork</li>
+            <li>• Time Management</li>
+            <li>• MARKETING</li>
+            <li>• WPS Office</li>
+            <li>• Google Sheets</li>
+        </ul>
+
+        <h2>Languages</h2>
+        <ul>
+            <li>• English</li>
+            <li>• Tamil</li>
+            <li>• Sinhala</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1>THANUSHAN THARMALINGAM</h1>
+        </header>
+
+        <h2 class="section-header">About Me</h2>
+        [span_1](start_span)<p>To obtain challenging position in a high-quality environment and situations where my experience and academic skills will add value to the operation.[span_1](end_span)</p>
+
+        <h2 class="section-header">Experience</h2>
+        
+        <div class="experience-item">
+            <span class="date-range">SEP 2024 TO STILL</span>
+            <span class="job-title">Manager</span>
+            [span_2](start_span)<span class="company-name">Next Capital Trust[span_2](end_span)</span>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-range">JUL 2022 TO SEP 2024</span>
+            <span class="job-title">Recovery Officer</span>
+            [span_3](start_span)<span class="company-name">Commercial Credit[span_3](end_span)</span>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-range">MARCH 2022 TO JUL 2022</span>
+            <span class="job-title">Executive - Deputy HOB</span>
+            [span_4](start_span)<span class="company-name">LB Finance PLC[span_4](end_span)</span>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-range">DEC 2020 TO MARCH 2022</span>
+            <span class="job-title">Recovery Officer</span>
+            [span_5](start_span)<span class="company-name">Commercial Credit[span_5](end_span)</span>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-range">JUN 2018 TO DEC 2020</span>
+            <span class="job-title">Credit (Marketing Officer)</span>
+            [span_6](start_span)<span class="company-name">Commercial Credit[span_6](end_span)</span>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-range">SEP 2016 TO MARCH 2018</span>
+            <span class="job-title">Credit (Marketing Officer)</span>
+            [span_7](start_span)<span class="company-name">LB Finance PLC[span_7](end_span)</span>
+        </div>
+
+        <h2 class="section-header">Education</h2>
+        [span_8](start_span)<p><strong>G.C.E O/L EXAMINATION</strong> (2014) - Completed[span_8](end_span)<br>
+        <small>Index no. 3652530</small></p>
+        
+        [span_9](start_span)<p><strong>G.C.E O/L EXAMINATION</strong> (2011/2016) - Completed[span_9](end_span)<br>
+        <small>Index no. 14711099/69079870</small></p>
+
+        <h2 class="section-header">References</h2>
+        <div class="ref-container">
+            <div>
+                <strong>S. Vijitharan</strong><br>
+                Operation Manager<br>
+                Next Capital Trust<br>
+                [span_10](start_span)📞 0777162875[span_10](end_span)
+            </div>
+            <div>
+                <strong>S. Puvinthason</strong><br>
+                DO<br>
+                DS office<br>
+                [span_11](start_span)📞 0771339327[span_11](end_span)
+            </div>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
